@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Panas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="text-slate-900">
+    <header class="bg-white shadow-sm sticky top-0 z-20">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-indigo-500 block"></span>
+          <span class="font-semibold tracking-wide">GamaBlog</span>
+        </div>
+        <nav class="hidden md:flex gap-6 text-sm text-slate-600">
+          <a href="#features" class="hover:text-indigo-600">Fitur</a>
+          <a href="#explore" class="hover:text-indigo-600">Eksplor</a>
+          <a href="#contact" class="hover:text-indigo-600">Kontak</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 pb-20 space-y-24">
+      <section
+        class="mt-12 md:mt-16 grid grid-cols-1 md:grid-cols-2 gap-10 items-center"
+      >
+        <div class="space-y-6">
+          <p class="text-sm uppercase tracking-[0.3em] text-indigo-500">
+            Gama Blog Studio
+          </p>
+          <h1 class="text-4xl md:text-5xl font-bold leading-tight">
+            Koleksi artikel desain modern dengan narasi visual yang tenang.
+          </h1>
+          <p class="text-slate-600">
+            Website kami menyediakan beragam artikel berkualitas yang dikurasi secara mendalam, menghadirkan narasi visual yang modern serta informasi yang disajikan 
+            dengan gaya bahasa yang tenang dan mudah dipahami.
+            Setiap konten ditulis oleh kontributor berpengalaman untuk memberikan wawasan baru, inspirasi kreatif, dan pembahasan aktual yang relevan bagi para pembaca.
+          </p>
+          <div class="flex flex-wrap gap-4">
+            <button
+              class="px-6 py-3 bg-slate-900 text-white rounded-full font-medium"
+            >
+              Baca Sorotan
+            </button>
+            <button
+              class="px-6 py-3 bg-white border border-slate-200 rounded-full font-medium"
+            >
+              Lihat Arsip
+            </button>
+          </div>
+        </div>
+        <div class="bg-white rounded-3xl p-6 glass">
+          <div class="flex justify-between text-sm text-slate-500 mb-4">
+            <span>ARTIKEL HOT</span>
+          </div>
+          <div class="space-y-3">
+            <div class="flex gap-3 items-center p-3 bg-slate-900 rounded-2xl">
+              <div class="w-10 h-10 rounded-2xl bg-indigo-400"></div>
+              <div>
+                <p class="text-white font-semibold">Pasangan Bercerai Karena Anabul Bertengkar</p>
+                <p class="text-slate-300 text-sm">6 menit baca</p>
+              </div>
+            </div>
+            <div class="flex gap-3 items-center p-3 rounded-2xl bg-white">
+              <div class="w-10 h-10 rounded-2xl bg-indigo-100"></div>
+              <div>
+                <p class="font-semibold">4 Siswa Lolos Menjadi Pengibar Bendera Kabupaten Ende</p>
+                <p class="text-slate-500 text-sm">5 menit baca</p>
+              </div>
+            </div>
+            <div class="flex gap-3 items-center p-3 rounded-2xl bg-white">
+              <div class="w-10 h-10 rounded-2xl bg-slate-100"></div>
+              <div>
+                <p class="font-semibold">Kasus Korupsi RSUD Kolaka Timur, KPK Tahan 3 Tersangka Baru</p>
+                <p class="text-slate-500 text-sm">4 menit baca</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="space-y-8">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between">
+          <div>
+            <p class="text-indigo-500 text-sm uppercase tracking-[0.3em]">
+              Fitur
+            </p>
+            <h2 class="text-3xl font-semibold mt-2">
+              Portal artikel dengan kurasi relevan.
+            </h2>
+          </div>        
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+          <div class="p-5 bg-white rounded-2xl border border-slate-100">
+            <p class="text-slate-400 mb-3">01</p>
+            <h3 class="font-semibold text-lg mb-2">Narasi Mendalam</h3>
+            <p class="text-slate-500">
+              Editor kami menggabungkan data, opini, dan visual untuk membangun
+              cerita yang utuh.
+            </p>
+          </div>
+          <div class="p-5 bg-white rounded-2xl border border-slate-100">
+            <p class="text-slate-400 mb-3">02</p>
+            <h3 class="font-semibold text-lg mb-2">Eksperimen Visual</h3>
+            <p class="text-slate-500">
+              Layout modular memastikan pengalaman membaca selalu segar.
+            </p>
+          </div>
+          <div class="p-5 bg-slate-900 text-white rounded-2xl">
+            <p class="text-slate-400 mb-3">03</p>
+            <h3 class="font-semibold text-lg mb-2">Kolaborasi Komunitas</h3>
+            <p class="text-slate-300">
+              Penulis tamu dikurasi berdasarkan keahlian niche serta etika
+              riset.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="explore" class="space-y-8">
+        <div class="flex flex-col md:flex-row md:items-center md:justify-between">
+          <div>
+            <p class="text-indigo-500 text-sm uppercase tracking-[0.3em]">
+              Eksplor
+            </p>
+            <h2 class="text-3xl font-semibold mt-2">
+              Pilih artikel dan dalami detailnya.
+            </h2>
+          </div>
+          <div id="topic-pills" class="flex flex-wrap gap-2 mt-4 md:mt-0"></div>
+        </div>
+        <div
+          id="article-list"
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"
+        ></div>
+      </section>
+    </main>
+    <footer
+      id="contact"
+      class="bg-slate-900 text-slate-300 py-10 mt-20 border-t border-slate-800"
+    >
+      <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row gap-6">
+        <div class="flex-1">
+          <p class="text-white font-semibold mb-2">Gama</p>
+          <p class="text-sm text-slate-400">
+            Studio blog modern untuk kreator internal dan brand butik.
+          </p>
+        </div>
+        <div class="flex-1">
+          <p class="text-white font-semibold mb-2">Kontak</p>
+          <p class="text-sm">galang@gmail.studio</p>
+          <p class="text-sm">Jl. Bersama dia</p>
+        </div>
+        <div class="flex-1">
+          <p class="text-white font-semibold mb-2">Sosial</p>
+          <p class="text-sm">IG · @gagalagang___</p>
+        </div>
+      </div>  
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
